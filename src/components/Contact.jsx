@@ -140,7 +140,7 @@ const Contact = () => {
                 <div className="flex-1">
                   <p>{responseMsg}</p>
                   <a
-                    href={`mailto:tamilaraanm@gmail.com?subject=Contact from ${encodeURIComponent(formData.name || 'Portfolio Visitor')}&body=${encodeURIComponent(formData.message || '')}`}
+                    href={`mailto:tamilaraan87@gmail.com?subject=Contact from ${encodeURIComponent(formData.name || 'Portfolio Visitor')}&body=${encodeURIComponent(formData.message || '')}`}
                     className="underline text-blue-300 hover:text-blue-200 mt-1 inline-block text-xs"
                   >
                     Click here to send directly via email
@@ -187,10 +187,10 @@ const Contact = () => {
                     <div className="min-w-0">
                       <p className="text-xs text-gray-400">Email Me At</p>
                       <a
-                        href="mailto:tamilaraanm@gmail.com"
+                        href="mailto:tamilaraan87@gmail.com"
                         className="text-sm sm:text-base text-blue-300 hover:underline truncate block"
                       >
-                        tamilaraanm@gmail.com
+                        tamilaraan87@gmail.com
                       </a>
                     </div>
                   </div>

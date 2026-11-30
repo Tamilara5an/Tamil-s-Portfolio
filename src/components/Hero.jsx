@@ -70,7 +70,7 @@ const Hero = ({ scrollToSection }) => {
             <button
               onClick={() =>
                 window.open(
-                  "https://drive.google.com/file/d/1iN1wiaRuug_UVhx5IYClt1wAHmwr7K5W/view?usp=sharing",
+                  "https://drive.google.com/drive/folders/17-3BMlzagziHad7InoUMS1xaHhFhaQt4",
                   "_blank"
                 )
               }
