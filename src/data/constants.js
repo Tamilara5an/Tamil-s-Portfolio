@@ -153,6 +153,7 @@ export const NAV_ITEMS = [
   "about",
   "skills",
   "projects",
+  "freelancing",
   "experience",
   "contact",
 ];
