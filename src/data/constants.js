@@ -2,6 +2,7 @@ import ecomImg from "../assets/ecom.jpeg";
 import weatherImg from "../assets/weather.jpeg";
 import blogImg from "../assets/blog.jpeg";
 import taskImg from "../assets/task.jpg";
+import chatBotImg from "../assets/chat bot v2.jpg";
 import augustLogo from "../assets/august.jpg";
 import wiseworkLogo from "../assets/wisework.png";
 import hanodaleLogo from "../assets/hanodale.jpg";
@@ -31,6 +32,14 @@ export const projects = [
     github:
       "https://github.com/Tamilara5an/BlogApplication-using-Blazor-ServerApp",
     image: blogImg,
+  },
+  {
+    title: "AI - Assist Chatbot",
+    description:
+      "Built an AI-powered support chatbot for Augustinnovate, Procesync, and mono-dev with animated explainers, Jira ticket creation and tracking, and a manager dashboard for support trends.",
+    tags: ["React", "Node.js", "Express", "Groq AI", "Jira"],
+    github: "https://github.com/Nishitaa30/hackathon",
+    image: chatBotImg,
   },
   {
     title: "Task Management System",
