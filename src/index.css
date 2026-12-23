@@ -17,6 +17,15 @@ body {
   color: #e2e8f0;
 }
 
+.particle-cursor {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: block;
+  pointer-events: none;
+  overflow: hidden;
+}
+
 ::selection {
   background-color: #7c3aed;
   color: #ffffff;
@@ -41,6 +50,58 @@ body {
   box-shadow:
     0 20px 25px -5px rgba(124, 58, 237, 0.1),
     0 10px 10px -5px rgba(124, 58, 237, 0.04);
+}
+
+.project-card {
+  position: relative;
+  isolation: isolate;
+}
+
+.project-card::before {
+  content: '';
+  position: absolute;
+  inset: -25%;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(
+    circle at 50% 45%,
+    rgba(217, 70, 239, 0.32),
+    rgba(124, 58, 237, 0.16) 38%,
+    transparent 70%
+  );
+  filter: blur(22px);
+  transform: scale(0.92);
+  transition: opacity 350ms ease, transform 500ms ease;
+}
+
+.project-card > * {
+  position: relative;
+  z-index: 1;
+}
+
+.project-card:hover::before,
+.project-card:focus-within::before {
+  opacity: 1;
+  transform: scale(1.08);
+}
+
+.project-card img {
+  transition: filter 350ms ease, transform 500ms ease;
+}
+
+.project-card:hover img,
+.project-card:focus-within img {
+  filter: saturate(1.15);
+  transform: scale(1.03);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .project-card,
+  .project-card::before,
+  .project-card img {
+    transition-duration: 0.01ms;
+  }
 }
 
 .timeline-item::before {

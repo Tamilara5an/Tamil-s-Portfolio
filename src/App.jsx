@@ -8,6 +8,7 @@ import FreelancingProjects from './components/FreelancingProjects'
 import Experience from './components/Experience'
 import Contact    from './components/Contact'
 import Footer     from './components/Footer'
+import ParticleCursor from './components/ParticleCursor'
 import { NAV_ITEMS } from './data/constants'
 
 const App = () => {
@@ -40,6 +41,7 @@ const App = () => {
 
   return (
     <div className="min-h-screen overflow-x-hidden w-full bg-[#0f172a] text-[#e2e8f0]">
+      <ParticleCursor />
       <Navbar
         activeSection={activeSection}
         scrollToSection={scrollToSection}
